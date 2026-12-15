@@ -203,7 +203,7 @@
       "homeLogo": "images/palermo.png",
       "awayTeam": "Pisa",
       "awayLogo": "images/pisa.png",
-      "startTimeIrish": "2027-01-16T17:00",
+      "startTimeIrish": "2027-01-16T18:30",
       "competition": "Serie B",
       "comments": "Match 21"
     },
@@ -212,7 +212,7 @@
       "homeLogo": "images/pisa.png",
       "awayTeam": "Hellas Verona",
       "awayLogo": "images/hellas_verona.png",
-      "startTimeIrish": "2027-01-23T17:00",
+      "startTimeIrish": "2027-01-23T16:15",
       "competition": "Serie B",
       "comments": "Match 22"
     },
@@ -221,7 +221,7 @@
       "homeLogo": "images/cremonese.png",
       "awayTeam": "Pisa",
       "awayLogo": "images/pisa.png",
-      "startTimeIrish": "2027-01-30T17:00",
+      "startTimeIrish": "2027-01-30T16:15",
       "competition": "Serie B",
       "comments": "Match 23"
     },
@@ -230,7 +230,7 @@
       "homeLogo": "images/pisa.png",
       "awayTeam": "Empoli",
       "awayLogo": "images/empoli.png",
-      "startTimeIrish": "2027-02-06T17:00",
+      "startTimeIrish": "2027-02-06T16:00",
       "competition": "Serie B",
       "comments": "Match 24"
     },
@@ -239,7 +239,7 @@
       "homeLogo": "images/pisa.png",
       "awayTeam": "Juve Stabia",
       "awayLogo": "images/juve_stabia.png",
-      "startTimeIrish": "2027-02-13T17:00",
+      "startTimeIrish": "2027-02-13T16:00",
       "competition": "Serie B",
       "comments": "Match 25"
     },
